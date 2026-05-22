@@ -1,0 +1,48 @@
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+}
+
+.movie-card{
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  align-items: center;
+
+  background-color: #2d3b58;
+  color: white;
+  padding: 10px;
+  border-radius: 12px; 
+  cursor: pointer;
+}
+
+.movie-card img{
+  width: 100%;
+  height: 75%;
+  object-fit: cover;
+  border-radius: 10px;
+}
+
+.movie-card-info{
+  width: 100%;
+
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: center;
+  padding: 5px 10px;
+}
+
+ h2{
+  font-size: 18px;
+  font-weight: bold;
+  margin: 10px;
+}
+
+ p{
+  font-size: 15px;
+  font-weight: bold;
+  margin:5px;
+}
+
